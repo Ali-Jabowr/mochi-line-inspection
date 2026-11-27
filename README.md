@@ -69,4 +69,4 @@ I designed the system, set the specifications and test rules, ran both factory v
 
 ## Source code
 
-The source is private. It is available for review on request: contact me and I can give temporary read access or walk through it on a call.
+The source is private. It is available for review on request: contact me on [LinkedIn](https://www.linkedin.com/in/ali-jabour) and I can give temporary read access or walk through it on a call.
